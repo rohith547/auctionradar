@@ -1,0 +1,21 @@
+{
+  "name": "auctionradar",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node scheduler.js",
+    "bot": "node bot.js",
+    "setup": "node setup_auto.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "Automated Nellis Auction deal hunter with Telegram bot",
+  "dependencies": {
+    "better-sqlite3": "^12.6.2",
+    "dotenv": "^17.3.1",
+    "node-cron": "^4.2.1",
+    "node-telegram-bot-api": "^0.67.0",
+    "playwright-chromium": "^1.58.2"
+  }
+}
